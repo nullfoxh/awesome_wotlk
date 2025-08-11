@@ -328,7 +328,7 @@ Arguments: **range**`number`
 
 Default: **20**
 
-Limited to [5 – 30] range.
+Limited to [5 – 20] range.
 
 Controls the maximum distance (in yards) within which the interaction will look for eligible entities or objects.
 

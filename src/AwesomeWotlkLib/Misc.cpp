@@ -315,7 +315,7 @@ static int CVarHandler_interactionMode(Console::CVar*, const char*, const char* 
 static int CVarHandler_interactionRange(Console::CVar* cvar, const char*, const char* value, void*)
 {
     float v = std::atof(value);
-    if (v < 5.0f || v > 30.0f)
+    if (v < 5.0f || v > 20.0f)
         return 0;
 
     return 1;
